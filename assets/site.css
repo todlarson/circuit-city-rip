@@ -51,3 +51,6 @@ table:has(th:nth-child(6)) tr:has(strong) { background: #ffee32; }
   table:has(th:nth-child(6)) td:is(:nth-child(2), :nth-child(3)) { display: block; }
 }
 @media print { body { max-width: none; padding: 0; } nav, footer { display: none; } }
+
+/* Two-column fact tables have a blank header row, which Markdown requires. */
+table:not(:has(th:nth-child(3))) thead { display: none; }
