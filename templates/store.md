@@ -14,6 +14,6 @@
 |---|---|---|
 | | | |
 
-## What we worked out, and what we don't know
+## Inferred and unknown
 
 -

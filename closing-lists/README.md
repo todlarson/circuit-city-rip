@@ -9,10 +9,10 @@
 
 ## Virginia stores on each list
 
-- **January 2009:** includes #3844 Fairfax Towne Center. The other Virginia stores haven't been copied here yet.
-- **November 2008:** #1604 Charlottesville, #3172 Manassas, #803 Tyson's Corner.
-- **February 2005:** Lynchburg.
-- **February 2004:** Martinsville.
+- January 2009: 22 stores, including #3844 Fairfax Towne Center. They are [typed out on the front page](../README.md).
+- November 2008: #1604 Charlottesville, #3172 Manassas, #803 Tyson's Corner.
+- February 2005: Lynchburg.
+- February 2004: Martinsville.
 
 ## Still missing
 

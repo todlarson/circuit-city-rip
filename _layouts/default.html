@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | default: "Page" | escape }}, {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+{% unless page.url == "/" %}<nav aria-label="Site">
+<a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<a href="{{ '/stores/' | relative_url }}">Stores</a>
+<a href="{{ '/closing-lists/' | relative_url }}">Closing lists</a>
+</nav>{% endunless %}
+<main>
+{{ content }}
+</main>
+<footer><a href="https://github.com/{{ site.repository }}">Source files on GitHub</a></footer>
+</body>
+</html>

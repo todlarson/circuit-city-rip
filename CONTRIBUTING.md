@@ -7,7 +7,7 @@
 ## Evidence rules
 
 - Link a source for every fact.
-- **Primary** means company documents, permits, court or SEC filings, and dated photos. **Secondary** means news, wikis and forums.
+- Primary means company documents, permits, court or SEC filings, and dated photos. Secondary means news, wikis and forums.
 - Write "inferred" next to anything a source doesn't say directly.
 - Write "unknown" instead of guessing.
 - Link to other people's photos. Copy them here only with permission.

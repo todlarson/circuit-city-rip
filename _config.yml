@@ -1,0 +1,22 @@
+title: Circuit City RIP
+description: Circuit City stores, when they opened and closed, and the sources for each.
+url: https://todlarson.github.io
+baseurl: /circuit-city-rip
+repository: todlarson/circuit-city-rip
+
+# GitHub Pages turns these on by itself. They are listed for local builds.
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+
+# Without this, Pages skips CONTRIBUTING.md and the link to it breaks.
+include:
+  - CONTRIBUTING.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

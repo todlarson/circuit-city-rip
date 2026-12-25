@@ -1,6 +1,6 @@
 # Store #3844: Fairfax Towne Center
 
-**Did it exist? Yes.** Circuit City's own records, county permits and the landlord's filing all say so.
+Circuit City's own closing list, three county permits and a filing by the landlord all name this store.
 
 | | |
 |---|---|
@@ -27,28 +27,36 @@
 | October 23, 2009 | Landlord reported Jo-Ann replacing Circuit City | [SEC filing](https://www.sec.gov/Archives/edgar/data/894315/000095012309052473/0000950123-09-052473-index.htm) |
 | December 2009 | Jo-Ann permit | [County permit](https://ldip.fairfaxcounty.gov/page/detail?uri=%2Fdocs%2Ffido%2Fpermit-1457881.xml) |
 
-## The strongest evidence
+## What the main sources say
 
-**1. Circuit City's closing list** (primary source). [January 16, 2009, page 9](https://web.archive.org/web/20140406043846/http://files.shareholder.com/downloads/CC/521857082x0x264592/26243352-FB3D-4712-9C35-263BFCA04C76/Store_List_Liquidation_011609.pdf):
+Circuit City's closing list is a primary source. This is the row from [January 16, 2009, page 9](https://web.archive.org/web/20140406043846/http://files.shareholder.com/downloads/CC/521857082x0x264592/26243352-FB3D-4712-9C35-263BFCA04C76/Store_List_Liquidation_011609.pdf):
 
-> 3844 | FAIRFAX TOWNE CENTER | 4110 WEST OX ROAD | FAIRFAX | VA | 22033
+| Store # | Store Name | Street Address | City | State | ZIP |
+|---|---|---|---|---|---|
+| **3844** | **FAIRFAX TOWNE CENTER** | **4110 WEST OX ROAD** | **FAIRFAX** | **VA** | **22033** |
 
-**2. Fairfax County permits** (primary source). Three 2008 permits name Circuit City as the tenant at 12124 Fairfax Towne Center. The April permit says "NEW TENANT LAYOUT".
+The Fairfax County permits are primary sources too. Three from 2008 name Circuit City as the tenant at 12124 Fairfax Towne Center. The April permit says "NEW TENANT LAYOUT".
 
-**3. The landlord's SEC filing** (primary source). A table of re-leased spaces lists the center, location, new tenant, former tenant and square feet:
+The landlord's SEC filing, also a primary source, has a table of re-leased spaces with this row:
 
-> Fairfax Towne Center | Fairfax, VA | Jo-Ann | Circuit City | 23,000
+| Center | Location | New tenant | Former tenant | Square feet |
+|---|---|---|---|---|
+| Fairfax Towne Center | Fairfax, VA | Jo-Ann | Circuit City | 23,000 |
 
-**4. Photos.** [Nathan Winter's Flickr photos](https://www.flickr.com/photos/industriarts/3393711744/) from March 28, 2009 show the emptied store. The location comes from the photographer's caption.
+[Nathan Winter's Flickr photos](https://www.flickr.com/photos/industriarts/3393711744/) from March 28, 2009 show the emptied store. The location comes from the photographer's caption.
 
-## What we worked out, and what we don't know
+## Inferred and unknown
 
-- **The two addresses are the same store (inferred).** 12124 is the unit and 4110 West Ox Road is an address for the center. The permits and the landlord's filing show the same change from Circuit City to Jo-Ann.
-- **Opening day: unknown.** Permit work ran into autumn 2008, so it probably opened around then.
-- **Last day: unknown.** The whole chain finished its closing sales on March 8, 2009, so this store closed by then.
-- **Tower Records' last day: unknown.** The chain began liquidating in October 2006. On December 10, 2006 the Washington Post reported that the remaining stores should be gone by Christmas, without naming Fairfax.
-- **A photo showing the Circuit City sign:** not found yet.
+The two addresses are the same store (inferred). 12124 is the unit and 4110 West Ox Road is an address for the center. The permits and the landlord's filing show the same change from Circuit City to Jo-Ann.
 
-## Don't confuse it with
+The opening day is unknown. Permit work ran into autumn 2008, so it probably opened around then.
+
+The last day is unknown. The whole chain finished its closing sales on March 8, 2009, so this store closed by then.
+
+Tower Records' last day is unknown. The chain began liquidating in October 2006. On December 10, 2006 the Washington Post reported that the remaining stores should be gone by Christmas, without naming Fairfax.
+
+No photo showing the Circuit City sign has been found yet.
+
+## The other Fairfax store
 
 The [older Fairfax Circuit City](../3102-james-swart-circle/README.md) at 11220 James Swart Circle was a different store.
